@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arrow functions</title>
+  </head>
+  <body>
+    <script>
+      //Arrow functions sao uma forma mais concisa de escrever funcoes em JavaScript
+      // elas sao anonimas e nao tem seu proprio this, ou seja, o valor de this dentro de uma arrow function e o mesmo valor de this do contexto onde a arrow function foi definida
+
+      const ireland = ["Dublin", "galway", "Cork"];
+
+      //map cria um novo array com os resultados da chamada de uma funcao para cada elemento do array original
+      const love = ireland.map(function (name) {
+        return `I love ${name}`;
+      });
+      console.log(love);
+      const loveArrow = ireland.map((name) => {
+        return `I love ${name}`;
+      });
+      console.log(loveArrow);
+      //se a funcao tiver apenas um parametro, podemos omitir os parenteses
+      const loveArrowSingle = ireland.map((name) => {
+        return `I love ${name}`;
+      });
+      console.log(loveArrowSingle);
+
+      const loveChain = ireland
+        .filter((name) => name === "Dublin")
+        .map((name) => `I love ${name}`);
+      console.log(loveChain);
+    </script>
+  </body>
+</html>

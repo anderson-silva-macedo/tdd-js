@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escopo no JS</title>
+  </head>
+  <body>
+    <script>
+      //variaveis criadas com var tem escopo global ou seja podem ser acessadas de qualquer lugar do codigo a nao sr que estejam dentro de uma funcao
+
+      function sayAnimal() {
+        animal = "cat"; // a variavel esta definida dentro da funcao ou seja esta em escopo local
+        console.log(animal);
+      }
+      sayAnimal();
+      console.log(animal);
+
+      let sound = "meow";
+      const name = "Anderson";
+    </script>
+  </body>
+</html>

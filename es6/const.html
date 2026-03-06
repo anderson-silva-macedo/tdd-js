@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>const</title>
+  </head>
+  <body>
+    <script>
+      //variaveis criadas com const nao podem ser reatribuida ou seja nao poder ter seu valor alterado
+      // const nao 'e um objeto imutavel, ou seja, se a variavel for um objeto,as propriedade do objeto podem ser alteradas'
+      const number = 43;
+      console.log(name);
+
+      const nome = {
+        name: "Anderson",
+        age: 42,
+      };
+      console.log(nome);
+
+      Object.freeze(nome); // congelar o objeto para nao permitir a alteracao de suas propriedades
+      nome.age = 43;
+      console.log(nome);
+    </script>
+  </body>
+</html>

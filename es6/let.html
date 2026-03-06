@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>let escopo</title>
+  </head>
+  <body>
+    <script>
+      // se criar um variavel com let dentro do escopo nao podem ter o mesmo nome de uma variavel criada com var
+      var animal = "cat";
+      console.log(animal);
+      {
+        let animal = "dog";
+        console.log(animal);
+      }
+
+      console.log(animal);
+    </script>
+  </body>
+</html>

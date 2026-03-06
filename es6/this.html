@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>This arrow functions</title>
+  </head>
+  <body>
+    <button id="btn">Click me</button>
+    <button id="btn2">Click me 2</button>
+
+    <script>
+      const btn = document.getElementById("btn");
+      btn.addEventListener("click", function () {
+        console.log(this); //this dentro de uma funcao tradicional se refere ao elemento que disparou o evento, ou seja, o btn
+      });
+
+      const btn2 = document.getElementById("btn2");
+      btn2.addEventListener("click", () => {
+        console.log(this); //this dentro de uma arrow function se refere ao contexto onde a arrow function foi definida, ou seja, o escopo global, entao this se refere ao objeto window
+      });
+    </script>
+  </body>
+</html>
