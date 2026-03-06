@@ -1,0 +1,24 @@
+{
+  "name": "tdd",
+  "version": "1.0.0",
+  "description": "lib tdd js",
+  "keywords": [
+    "js",
+    "tdd"
+  ],
+  "homepage": "https://github.com/anderson-silva-macedo/tdd-js.git)#readme",
+  "bugs": {
+    "url": "https://github.com/anderson-silva-macedo/tdd-js.git)/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/anderson-silva-macedo/tdd-js.git).git"
+  },
+  "license": "MIT",
+  "author": "Anderson Macedo <andersonmacedo1782@hotmail.com> (https://andersonmacedo.com.br/)",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
