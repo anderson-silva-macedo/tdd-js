@@ -1,0 +1,9 @@
+root = true
+
+[*]
+ident_style= = space //tipo de indentação
+ident_size = 2 //tamanho da indentaçāo
+en_of_line = lf //quebra de linha
+charset = utf-8
+trim_trailing_whitespace = true //remove os espaços em branco no final da linha
+insert_final_newline = true //adiciona uma nova linha no final do arquivo
